@@ -5543,7 +5543,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"body-parser@npm:^1.20.2, body-parser@npm:~1.20.3":
+"body-parser@npm:^1.20.6":
+  version: 1.20.6
+  resolution: "body-parser@npm:1.20.6"
+  dependencies:
+    bytes: ~3.1.2
+    content-type: ~1.0.5
+    debug: 2.6.9
+    depd: 2.0.0
+    destroy: ~1.2.0
+    http-errors: ~2.0.1
+    iconv-lite: ~0.4.24
+    on-finished: ~2.4.1
+    qs: ~6.15.1
+    raw-body: ~2.5.3
+    type-is: ~1.6.18
+    unpipe: ~1.0.0
+  checksum: 9201c4c65362a7b81dd2dde6c006251905a62e5d56abacfc50f8cac2f91f27222c29e28a68325a4fa1b34dbd95c79ea1b725a15be45eab604bd2645f209f7ace
+  languageName: node
+  linkType: hard
+
+"body-parser@npm:~1.20.3":
   version: 1.20.5
   resolution: "body-parser@npm:1.20.5"
   dependencies:
@@ -8978,7 +8998,7 @@ __metadata:
     axios: ^1.4.0
     axios-debug-log: ^1.0.0
     babel-loader: ^9.1.3
-    body-parser: ^1.20.2
+    body-parser: ^1.20.6
     chai: ^4.3.7
     chai-as-promised: ^8.0.0
     chokidar: ^3.6.0
